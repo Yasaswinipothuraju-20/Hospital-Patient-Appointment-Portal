@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Home
+{% endblock %}
+
+{% block content %}
+
+<div class="text-center py-5">
+
+    <h1 class="display-3 fw-bold">
+
+        Hospital & Patient
+        <br>
+        Appointment Portal
+
+    </h1>
+
+    <p class="lead mt-4">
+
+        Book appointments with expert doctors anytime, anywhere.
+
+    </p>
+
+    <a href="{% url 'book_appointment' %}" class="btn btn-primary btn-lg">
+
+        Book Appointment
+
+    </a>
+
+</div>
+
+{% endblock %}

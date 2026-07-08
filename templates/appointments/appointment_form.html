@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block title %}
+Book Appointment
+{% endblock %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-lg-8">
+
+            <div class="card shadow">
+
+                <div class="card-header bg-primary text-white">
+                    <h3>Book Appointment</h3>
+                </div>
+
+                <div class="card-body">
+
+                    <form method="POST">
+
+                        {% csrf_token %}
+
+                        <div class="mb-3">
+                            <label class="form-label">Patient</label>
+                            {{ form.patient }}
+                            {{ form.patient.errors }}
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Doctor</label>
+                            {{ form.doctor }}
+                            {{ form.doctor.errors }}
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Appointment Date</label>
+                            {{ form.appointment_date }}
+                            {{ form.appointment_date.errors }}
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Time Slot</label>
+                            {{ form.time_slot }}
+                            {{ form.time_slot.errors }}
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Reason</label>
+                            {{ form.reason }}
+                            {{ form.reason.errors }}
+                        </div>
+
+                        <button type="submit" class="btn btn-success">
+                            Book Appointment
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
